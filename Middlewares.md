@@ -18,19 +18,19 @@ And whatever comes to your mind.
 
 It's simple. In utron you can define middlewares of two types, that is:
 
-``` 
+``` go
 func (http.Handler) http.Handler
 ```
 
 and 
 
-```
+```go
 func (*utron.Context) error
 ```
 
 This example middleware checks if user is currently authenticated and looks like this:
 
-```
+```go
 func checkSession(c *utron.Context) error {
 	session, _ := SessionStorage.Get(c.Request(), "golang-session")
 	// this conditional is required as we don't want to have nil in context data
@@ -53,7 +53,7 @@ Note: I am using [gorilla/sessions](http://www.gorillatoolkit.org/pkg/sessions) 
 
 This means that we have to register the middleware. This is done in controller `init` function. You just have to pass the middleware name (function name) to `utron.RegisterController`. You can register as many middlewares as you want.
 
-```
+```go
 func init() {
 	utron.RegisterController(NewTODO(), checkSession, sampleMiddleware1, sampleMiddleware2) // and so on
 }
