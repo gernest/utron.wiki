@@ -1,5 +1,3 @@
-# Middlewares
-
 ## What are middlewares?
 
 Middlewares are functions that run before HTTP request hits the controller method (controller action). If you are familiar with PHP frameworks, middlewares can be compared to the `beforeAction()` methods.
