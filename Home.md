@@ -1,5 +1,7 @@
 # Welcome to the utron wiki!
 
+The goal is to cover those topics that couldn't be covered by `README.md` file.
+
 ## Getting started
 
 Run this command to download library
