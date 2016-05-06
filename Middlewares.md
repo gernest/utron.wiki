@@ -19,7 +19,7 @@ And whatever comes to your mind.
 It's simple. In utron you can define middlewares of two types, that is:
 
 ``` 
-func (http.Handler) http.Handler)
+func (http.Handler) http.Handler
 ```
 
 and 
