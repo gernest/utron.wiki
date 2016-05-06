@@ -8,7 +8,7 @@ Run this command to download library
 $ go get github.com/gernest/utron
 ```
 
-You are now ready to develop. Simply take a look at [fixtures/todo](https://github.com/gernest/utron/fixtures/todo) example app and create your own. The `todo` app example is already well explained in `README.md` file.
+You are now ready to develop. Simply take a look at [fixtures/todo](https://github.com/gernest/utron/tree/master/fixtures/todo) example app and create your own. The `todo` app example is already well explained in `README.md` file.
 
 ### More complex examples?
 
