@@ -4,7 +4,15 @@ The goal is to cover those topics that couldn't be covered by `README.md` file.
 
 ## Getting started
 
-Run this command to download library
+`utron` requires Go in version 1.4 or higher.
+
+Run this command to download stable release
+
+```
+$ go get gopkg.in/gernest/utron.v1
+```
+
+Or this command to obtain current `master` branch
 
 ```
 $ go get github.com/gernest/utron
