@@ -51,11 +51,11 @@ Note: I am using [gorilla/sessions](http://www.gorillatoolkit.org/pkg/sessions) 
 
 ## Now it's time to tell `utron` that we want the middleware to be executed
 
-This means that we have to register the middleware. This is done in controller `init` function. You just have to pass the middleware name (function name) to `utron.RegisterController`. You can register as many middlewares as you want.
+This means that we have to register the middleware. This is done in controller `init` function. You just have to pass the middleware name (function name) to `utron.AddController`. You can register as many middlewares as you want.
 
 ```go
 func init() {
-	utron.RegisterController(NewTODO(), checkSession, sampleMiddleware1, sampleMiddleware2) // and so on
+	utron.AddController(NewTODO(), checkSession, sampleMiddleware1, sampleMiddleware2) // and so on
 }
 ```
 
